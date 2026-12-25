@@ -58,7 +58,7 @@
     "@vitest/ui": "^5.0.5",
     "eslint": "^10.13.0",
     "eslint-config-prettier": "^10.1.8",
-    "fast-check": "^4.9.0",
+    "fast-check": "^5.0.1",
     "globals": "^17.13.0",
     "husky": "^9.1.7",
     "prettier": "^3.2.5",
